@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cape Escape — Cape Town Travel Guide</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f8fafc;
+    }
+
+    .hero {
+      background-image: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)), url('https://images.unsplash.com/photo-1576485290814-1c72aa4bbb8e?q=80&w=1600&auto=format&fit=crop');
+      background-size: cover;
+      background-position: center;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HERO -->
+  <section class="hero min-h-screen text-white flex items-center justify-center px-6">
+    <div class="max-w-4xl text-center">
+      <h1 class="text-6xl font-bold mb-6">🌍 Cape Escape</h1>
+      <p class="text-2xl mb-8">
+        The ultimate luxury and adventure travel guide for Cape Town.
+      </p>
+      <p class="text-lg text-gray-200 mb-10">
+        Discover restaurants, nightlife, beaches, wine farms, safari experiences, yacht adventures, mountain hikes and hidden gems.
+      </p>
+
+      <div class="flex flex-wrap justify-center gap-4">
+        <a href="#packages" class="bg-orange-500 hover:bg-orange-600 px-8 py-4 rounded-2xl text-xl font-bold">
+          View Packages
+        </a>
+
+        <a href="#guide" class="bg-white text-black hover:bg-gray-100 px-8 py-4 rounded-2xl text-xl font-bold">
+          Explore Guide
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTRO -->
+  <section class="py-20 px-6 bg-white">
+    <div class="max-w-6xl mx-auto grid md:grid-cols-3 gap-8">
+
+      <div class="bg-gray-50 rounded-3xl p-8 shadow-lg">
+        <div class="text-5xl mb-4">🍷</div>
+        <h3 class="text-2xl font-bold mb-3">Wine & Luxury</h3>
+        <p>
+          Experience Constantia and Stellenbosch wine farms, rooftop dining, luxury spas and sunset yacht cruises.
+        </p>
+      </div>
+
+      <div class="bg-gray-50 rounded-3xl p-8 shadow-lg">
+        <div class="text-5xl mb-4">🏖️</div>
+        <h3 class="text-2xl font-bold mb-3">Beach & Adventure</h3>
+        <p>
+          Visit Camps Bay, Clifton, Muizenberg and Boulders Beach with activities including surfing, hiking and paragliding.
+        </p>
+      </div>
+
+      <div class="bg-gray-50 rounded-3xl p-8 shadow-lg">
+        <div class="text-5xl mb-4">🌃</div>
+        <h3 class="text-2xl font-bold mb-3">Nightlife & Culture</h3>
+        <p>
+          Discover Long Street, rooftop bars, jazz lounges, African cuisine and local artisan markets.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide" class="py-20 px-6 bg-slate-100">
+    <div class="max-w-7xl mx-auto">
+      <h2 class="text-5xl font-bold text-center mb-14">📍 Top Cape Town Experiences</h2>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+        <div class="bg-white rounded-3xl overflow-hidden shadow-xl">
+          <img src="https://images.unsplash.com/photo-1580060839134-75a5edca2e99?q=80&w=1200&auto=format&fit=crop" class="h-56 w-full object-cover">
+          <div class="p-6">
+            <h3 class="text-2xl font-bold mb-3">🍽️ Top Restaurants</h3>
+            <ul class="space-y-2 text-gray-700">
+              <li>• The Test Kitchen Fledgelings</li>
+              <li>• GOLD Restaurant</li>
+              <li>• La Colombe</li>
+              <li>• Salsify at the Roundhouse</li>
+              <li>• Harbour House Kalk Bay</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-3xl overflow-hidden shadow-xl">
+          <img src="https://images.unsplash.com/photo-1528127269322-539801943592?q=80&w=1200&auto=format&fit=crop" class="h-56 w-full object-cover">
+          <div class="p-6">
+            <h3 class="text-2xl font-bold mb-3">🎉 Fun Activities</h3>
+            <ul class="space-y-2 text-gray-700">
+              <li>• Table Mountain Cableway</li>
+              <li>• Shark Cage Diving</li>
+              <li>• Quad Biking Atlantis Dunes</li>
+              <li>• Helicopter Tours</li>
+              <li>• Sunset Yacht Cruises</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-3xl overflow-hidden shadow-xl">
+          <img src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?q=80&w=1200&auto=format&fit=crop" class="h-56 w-full object-cover">
+          <div class="p-6">
+            <h3 class="text-2xl font-bold mb-3">🏝️ Best Places</h3>
+            <ul class="space-y-2 text-gray-700">
+              <li>• Camps Bay Beach</li>
+              <li>• Bo-Kaap</li>
+              <li>• Cape Point</li>
+              <li>• V&A Waterfront</li>
+              <li>• Chapman's Peak Drive</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PACKAGES -->
+  <section id="packages" class="py-24 px-6 bg-white">
+    <div class="max-w-7xl mx-auto">
+      <h2 class="text-5xl font-bold text-center mb-6">💼 Travel Packages</h2>
+      <p class="text-center text-gray-600 max-w-3xl mx-auto mb-16 text-lg">
+        Packages include curated itineraries, maps, recommendations, nightlife guides and exclusive experiences.
+      </p>
+
+      <div class="grid lg:grid-cols-3 gap-10">
+
+        <!-- BASIC -->
+        <div class="bg-slate-50 rounded-3xl p-10 shadow-xl border">
+          <h3 class="text-3xl font-bold mb-4">1–3 Day Explorer</h3>
+          <div class="text-5xl font-bold text-orange-500 mb-6">$130</div>
+
+          <ul class="space-y-3 text-gray-700 mb-8">
+            <li>✅ Camps Bay & Clifton guide</li>
+            <li>✅ Best budget restaurants</li>
+            <li>✅ Local hidden gems</li>
+            <li>✅ Nightlife recommendations</li>
+            <li>✅ Self-guided itinerary</li>
+          </ul>
+
+          <div class="bg-white rounded-2xl p-4 mb-6 border">
+            <p class="text-sm text-gray-500 mb-2">Bitcoin Payment</p>
+            <code class="text-sm break-all font-mono">
+              112DDAzpWkyFfqcq9uh4b4AewZeE7WnFLu
+            </code>
+          </div>
+
+          <button class="w-full bg-orange-500 hover:bg-orange-600 text-white py-4 rounded-2xl text-lg font-bold">
+            Buy Package
+          </button>
+        </div>
+
+        <!-- PREMIUM -->
+        <div class="bg-black text-white rounded-3xl p-10 shadow-2xl scale-105 relative overflow-hidden">
+          <div class="absolute top-0 right-0 bg-orange-500 px-4 py-2 rounded-bl-2xl font-bold">
+            MOST POPULAR
+          </div>
+
+          <h3 class="text-3xl font-bold mb-4">4–7 Day Luxury</h3>
+          <div class="text-5xl font-bold text-orange-400 mb-6">$260</div>
+
+          <ul class="space-y-3 text-gray-200 mb-8">
+            <li>✅ Wine farm experiences</li>
+            <li>✅ Luxury dining recommendations</li>
+            <li>✅ VIP nightlife guide</li>
+            <li>✅ Adventure activity packages</li>
+            <li>✅ Scenic road trip itinerary</li>
+            <li>✅ Rooftop bars & lounges</li>
+            <li>✅ Premium travel maps</li>
+          </ul>
+
+          <div class="bg-zinc-900 rounded-2xl p-4 mb-6 border border-zinc-700">
+            <p class="text-sm text-gray-400 mb-2">Bitcoin Payment</p>
+            <code class="text-sm break-all font-mono text-orange-300">
+              112DDAzpWkyFfqcq9uh4b4AewZeE7WnFLu
+            </code>
+          </div>
+
+          <button class="w-full bg-orange-500 hover:bg-orange-600 text-white py-4 rounded-2xl text-lg font-bold">
+            Unlock Luxury Guide
+          </button>
+        </div>
+
+        <!-- ELITE -->
+        <div class="bg-slate-50 rounded-3xl p-10 shadow-xl border">
+          <h3 class="text-3xl font-bold mb-4">8–10 Day Elite</h3>
+          <div class="text-5xl font-bold text-orange-500 mb-6">$400+</div>
+
+          <ul class="space-y-3 text-gray-700 mb-8">
+            <li>✅ Private yacht experiences</li>
+            <li>✅ Helicopter and safari guides</li>
+            <li>✅ Luxury accommodation suggestions</li>
+            <li>✅ Fine dining concierge list</li>
+            <li>✅ Exclusive hidden locations</li>
+            <li>✅ Photography locations</li>
+            <li>✅ Influencer & luxury hotspots</li>
+            <li>✅ Personalized itinerary PDF</li>
+          </ul>
+
+          <div class="bg-white rounded-2xl p-4 mb-6 border">
+            <p class="text-sm text-gray-500 mb-2">Bitcoin Payment</p>
+            <code class="text-sm break-all font-mono">
+              112DDAzpWkyFfqcq9uh4b4AewZeE7WnFLu
+            </code>
+          </div>
+
+          <button class="w-full bg-orange-500 hover:bg-orange-600 text-white py-4 rounded-2xl text-lg font-bold">
+            Get Elite Access
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ITINERARY -->
+  <section class="py-24 px-6 bg-slate-100">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-5xl font-bold text-center mb-14">🗓️ Suggested Itinerary</h2>
+
+      <div class="space-y-6">
+
+        <div class="bg-white rounded-3xl p-8 shadow-lg">
+          <h3 class="text-2xl font-bold mb-3">Day 1–2</h3>
+          <p>
+            Explore Camps Bay, V&A Waterfront, Bo-Kaap and enjoy sunset dining at premium restaurants.
+          </p>
+        </div>
+
+        <div class="bg-white rounded-3xl p-8 shadow-lg">
+          <h3 class="text-2xl font-bold mb-3">Day 3–5</h3>
+          <p>
+            Visit Table Mountain, Cape Point, Chapman’s Peak and enjoy wine tours in Constantia and Stellenbosch.
+          </p>
+        </div>
+
+        <div class="bg-white rounded-3xl p-8 shadow-lg">
+          <h3 class="text-2xl font-bold mb-3">Day 6–8</h3>
+          <p>
+            Experience yacht cruises, helicopter rides, nightlife districts and beach clubs.
+          </p>
+        </div>
+
+        <div class="bg-white rounded-3xl p-8 shadow-lg">
+          <h3 class="text-2xl font-bold mb-3">Day 9–10</h3>
+          <p>
+            Luxury spa day, safari adventure and private coastal experiences before departure.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-black text-white py-14 px-6">
+    <div class="max-w-6xl mx-auto text-center">
+      <h2 class="text-4xl font-bold mb-4">🌍 Cape Escape</h2>
+      <p class="text-gray-400 mb-6">
+        Premium Cape Town travel experiences and curated itineraries.
+      </p>
+
+      <div class="bg-zinc-900 rounded-2xl p-6 max-w-3xl mx-auto mb-6">
+        <p class="text-sm text-gray-400 mb-3">Bitcoin Payment Address</p>
+        <code class="text-orange-400 break-all font-mono text-sm">
+          112DDAzpWkyFfqcq9uh4b4AewZeE7WnFLu
+        </code>
+      </div>
+
+      <p class="text-sm text-gray-500">
+        Built for GitHub Pages Hosting • Responsive Design • Mobile Optimized
+      </p>
+    </div>
+  </footer>
+
+</body>
+</html>
